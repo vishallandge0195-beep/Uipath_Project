@@ -1,0 +1,680 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:p="http://schemas.uipath.com/workflow/activities/intelligentocr" xmlns:p1="http://schemas.uipath.com/workflow/activities/ocr" xmlns:p2="http://schemas.uipath.com/workflow/activities/intelligentocr/classification" xmlns:p3="http://schemas.uipath.com/workflow/activities/document-processing-contracts/dom" xmlns:p4="http://schemas.uipath.com/workflow/activities/document-processing-contracts/classification" xmlns:p5="http://schemas.uipath.com/workflow/activities/intelligentocr/extraction" xmlns:p6="http://schemas.uipath.com/workflow/activities/document-processing-contracts/extraction" xmlns:p7="http://schemas.uipath.com/workflow/activities/document-processing-contracts/results" xmlns:p8="http://schemas.uipath.com/workflow/activities/intelligentocr/training" xmlns:p9="http://schemas.uipath.com/workflow/activities/document-processing-contracts/taxonomy" xmlns:s="clr-namespace:System;assembly=System.Private.CoreLib" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>UiPath.DocumentProcessing.Contracts.Taxonomy</x:String>
+      <x:String>UiPath.IntelligentOCR.Activities.TaxonomyManagement</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.DocumentProcessing.Contracts</x:String>
+      <x:String>UiPath</x:String>
+      <x:String>UiPath.DocumentProcessing.Contracts.Dom</x:String>
+      <x:String>UiPath.IntelligentOCR.Activities.Digitization</x:String>
+      <x:String>UiPath.Vision.OCR</x:String>
+      <x:String>UiPath.OCR.Activities</x:String>
+      <x:String>UiPath.Platform.ResourceHandling</x:String>
+      <x:String>UiPath.OCR.Contracts</x:String>
+      <x:String>UiPath.OCR.Contracts.Activities</x:String>
+      <x:String>UiPath.DocumentProcessing.Contracts.Results</x:String>
+      <x:String>UiPath.IntelligentOCR.Activities.DocumentClassification</x:String>
+      <x:String>UiPath.DocumentProcessing.Contracts.Classification</x:String>
+      <x:String>UiPath.IntelligentOCR.Activities</x:String>
+      <x:String>UiPath.DU.Shared.Utils</x:String>
+      <x:String>UiPath.DocumentUnderstanding.ML.Activities.Utils</x:String>
+      <x:String>System.Numerics</x:String>
+      <x:String>UiPath.IntelligentOCR.Activities.DataExtraction</x:String>
+      <x:String>UiPath.DocumentProcessing.Contracts.DataExtraction</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.DU.Shared.Actions</x:String>
+      <x:String>UiPath.DocumentProcessing.Contracts.Actions</x:String>
+      <x:String>UiPath.IntelligentOCR.Activities.Actions</x:String>
+      <x:String>UiPath.IntelligentOCR.Activities.Training</x:String>
+      <x:String>UiPath.DocumentProcessing.Contracts.Training</x:String>
+      <x:String>UiPath.IntelligentOCR.StudioWeb.Activities.DocumentClassification</x:String>
+      <x:String>UiPath.IntelligentOCR.Actions.Abstractions</x:String>
+      <x:String>UiPath.IntelligentOCR.StudioWeb.Activities.DataValidation</x:String>
+      <x:String>UiPath.IntelligentOCR.StudioWeb.Activities.Bindings</x:String>
+      <x:String>UiPath.IntelligentOCR.StudioWeb.Activities.DataExtraction</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>UiPath.DocumentProcessing.Contracts</AssemblyReference>
+      <AssemblyReference>UiPath.IntelligentOCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.DocumentUnderstanding.ML.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Memory.Data</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities.Api</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Core</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Contracts</AssemblyReference>
+      <AssemblyReference>UiPath.IntelligentOCR</AssemblyReference>
+      <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.Watcher</AssemblyReference>
+      <AssemblyReference>System.IO.Packaging</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.AccessControl</AssemblyReference>
+      <AssemblyReference>System.IO.FileSystem.DriveInfo</AssemblyReference>
+      <AssemblyReference>UiPath.IntelligentOCR.StudioWeb.Activities</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="729.2,4717.6" sap2010:WorkflowViewState.IdRef="Sequence_1">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="p9:DocumentTaxonomy" Name="Taxonomy" />
+      <Variable x:TypeArguments="x:String" Name="FilePath" />
+      <Variable x:TypeArguments="x:String" Name="documentText" />
+      <Variable x:TypeArguments="p3:Document" Name="DOM" />
+      <Variable x:TypeArguments="p7:ClassificationResult[]" Name="classificationResults" />
+      <Variable x:TypeArguments="p7:ExtractionResult" Name="extractionResults" />
+      <Variable x:TypeArguments="p:DocumentValidationActionData" Name="ActionObject" />
+      <Variable x:TypeArguments="s:String[]" Name="pdfFilePath" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <Assign sap:VirtualizedContainerService.HintSize="548,174.4" sap2010:WorkflowViewState.IdRef="Assign_1">
+      <Assign.To>
+        <OutArgument x:TypeArguments="s:String[]">[pdfFilePath]</OutArgument>
+      </Assign.To>
+      <Assign.Value>
+        <InArgument x:TypeArguments="s:String[]">[System.io.Directory.GetFiles("E:\UIPATH\Test","*.pdf")]</InArgument>
+      </Assign.Value>
+    </Assign>
+    <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="548,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[pdfFilePath]" />
+    <ui:ForEach x:TypeArguments="x:String" CurrentIndex="{x:Null}" DisplayName="For Each currentText" sap:VirtualizedContainerService.HintSize="548,4345.6" sap2010:WorkflowViewState.IdRef="ForEach`1_1" Values="[pdfFilePath]">
+      <ui:ForEach.Body>
+        <ActivityAction x:TypeArguments="x:String">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:String" Name="currentText" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Body" sap:VirtualizedContainerService.HintSize="546.4,4224" sap2010:WorkflowViewState.IdRef="Sequence_4">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="512.8,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_3" Level="Info" Message="[currentText]" />
+            <Assign sap:VirtualizedContainerService.HintSize="512.8,174.4" sap2010:WorkflowViewState.IdRef="Assign_3">
+              <Assign.To>
+                <OutArgument x:TypeArguments="x:String">[FilePath]</OutArgument>
+              </Assign.To>
+              <Assign.Value>
+                <InArgument x:TypeArguments="x:String">[currentText]</InArgument>
+              </Assign.Value>
+            </Assign>
+            <p:LoadTaxonomy DisplayName="Load Taxonomy" sap:VirtualizedContainerService.HintSize="512.8,137.6" sap2010:WorkflowViewState.IdRef="LoadTaxonomy_1" Taxonomy="[Taxonomy]" />
+            <p:DigitizeDocument ApplyOcrMigrated="True" ApplyOcrOnPdf="Auto" DegreeOfParallelism="-1" DetectCheckboxes="True" DisplayName="Digitize Document" DocumentObjectModel="[DOM]" DocumentPath="[FilePath]" DocumentText="[documentText]" ForceApplyOCR="False" sap:VirtualizedContainerService.HintSize="512.8,398.4" sap2010:WorkflowViewState.IdRef="DigitizeDocument_1">
+              <p:DigitizeDocument.OCREngine>
+                <ActivityFunc x:TypeArguments="sd:Image, x:String, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))" Argument2="{x:Reference __ReferenceID0}">
+                  <ActivityFunc.Argument1>
+                    <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+                  </ActivityFunc.Argument1>
+                  <p1:UiPathDocumentOCR Endpoint="{x:Null}" ImageFile="{x:Null}" Output="{x:Null}" Text="{x:Null}" UseLocalServer="{x:Null}" ApiKey="YX9WQGlz0dUWHi4P4Bt2oubA3YAPrI3pUUIrKMO4GnnwZ+y0Irj7g4PUrpV8sjxO0QnAeHBxQgRj3WXOdPEAMQ==" ComputeSkewAngle="False" DisplayName="UiPath Document OCR" ExtractWords="True" sap:VirtualizedContainerService.HintSize="312,91.2" sap2010:WorkflowViewState.IdRef="UiPathDocumentOCR_1" Image="[Image]" Language="auto" NoopExecution="False" Profile="None" Scale="1" Timeout="100000" UseSeparateOcrProcess="True">
+                    <p1:UiPathDocumentOCR.PredictionId>
+                      <InArgument x:TypeArguments="x:String">
+                        <DelegateArgumentValue x:TypeArguments="x:String" sap2010:WorkflowViewState.IdRef="DelegateArgumentValue`1_2">
+                          <DelegateInArgument x:TypeArguments="x:String" x:Name="__ReferenceID0" Name="PredictionId" />
+                        </DelegateArgumentValue>
+                      </InArgument>
+                    </p1:UiPathDocumentOCR.PredictionId>
+                    <p1:UiPathDocumentOCR.Source>
+                      <p1:OcrImageInput ImageFile="{x:Null}" Image="[Image]" />
+                    </p1:UiPathDocumentOCR.Source>
+                  </p1:UiPathDocumentOCR>
+                </ActivityFunc>
+              </p:DigitizeDocument.OCREngine>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </p:DigitizeDocument>
+            <p2:ClassifyDocumentScope ClassificationResults="[classificationResults]" DisplayName="Classify Document Scope" DocumentObjectModel="[DOM]" DocumentPath="[FilePath]" DocumentText="[documentText]" sap:VirtualizedContainerService.HintSize="512.8,553.6" sap2010:WorkflowViewState.IdRef="ClassifyDocumentScope_1" Taxonomy="[Taxonomy]" TaxonomyConfiguration="{}{&quot;TaxonomyMappings&quot;:{&quot;UI5d71c1580d3b4df9a992622b6549e7a0&quot;:{&quot;DocumentTypeMappings&quot;:{&quot;ABC.Finance.Purchase_doc&quot;:{&quot;OriginalDocumentTypeId&quot;:&quot;ABC.Finance.Purchase_doc&quot;,&quot;ClassifierDocumentTypeId&quot;:&quot;\&quot;purchase_orders\&quot;&quot;,&quot;IsDocumentTypeIdMapped&quot;:true},&quot;ABC.Covid.Covid&quot;:{&quot;OriginalDocumentTypeId&quot;:&quot;ABC.Covid.Covid&quot;,&quot;ClassifierDocumentTypeId&quot;:&quot;\&quot;Covid\&quot;&quot;,&quot;IsDocumentTypeIdMapped&quot;:true}}}},&quot;ClassifierMinimumConfidence&quot;:{&quot;UI5d71c1580d3b4df9a992622b6549e7a0&quot;:&quot;0&quot;},&quot;DocumentTypesByPersistenceId&quot;:{&quot;UI5d71c1580d3b4df9a992622b6549e7a0&quot;:[&quot;purchase_orders&quot;,&quot;Covid&quot;]}}">
+              <p2:ClassifyDocumentScope.Classifiers>
+                <p2:DuAppClassifier AvailableAssetPaths="{x:Array Type=x:String}" AvailableTags="{x:Array Type=x:String}" ErrorMessage="{x:Null}" ReferenceDocumentId="{x:Null}" RuntimeAssetPath="{x:Null}" RuntimeTenantUrl="{x:Null}" SelectedTag="{x:Null}" WarningMessage="{x:Null}" DisplayName="Document Understanding Project Classifier" sap:VirtualizedContainerService.HintSize="382.4,195.2" sap2010:WorkflowViewState.IdRef="DuAppClassifier_2" PersistenceId="UI5d71c1580d3b4df9a992622b6549e7a0" SelectedProject="Modern_DU" SelectedVersion="Classifier" TimeoutMs="900000">
+                  <p2:DuAppClassifier.AvailableProjects>
+                    <x:Array Type="x:String">
+                      <x:String>Predefined</x:String>
+                      <x:String>Predefined Non-Latin Languages</x:String>
+                      <x:String>Modern_DU</x:String>
+                      <x:String>Test</x:String>
+                    </x:Array>
+                  </p2:DuAppClassifier.AvailableProjects>
+                  <p2:DuAppClassifier.AvailableVersions>
+                    <x:Array Type="x:String">
+                      <x:String>Classifier</x:String>
+                    </x:Array>
+                  </p2:DuAppClassifier.AvailableVersions>
+                  <p2:DuAppClassifier.ClassifierResult>
+                    <OutArgument x:TypeArguments="p4:ClassifierResult">
+                      <DelegateArgumentReference x:TypeArguments="p4:ClassifierResult">
+                        <DelegateOutArgument x:TypeArguments="p4:ClassifierResult" Name="ClassifierResult" />
+                      </DelegateArgumentReference>
+                    </OutArgument>
+                  </p2:DuAppClassifier.ClassifierResult>
+                  <p2:DuAppClassifier.DocumentObjectModel>
+                    <InArgument x:TypeArguments="p3:Document">
+                      <DelegateArgumentValue x:TypeArguments="p3:Document">
+                        <DelegateInArgument x:TypeArguments="p3:Document" Name="DocumentObjectModel" />
+                      </DelegateArgumentValue>
+                    </InArgument>
+                  </p2:DuAppClassifier.DocumentObjectModel>
+                  <p2:DuAppClassifier.DocumentPath>
+                    <InArgument x:TypeArguments="x:String">
+                      <DelegateArgumentValue x:TypeArguments="x:String">
+                        <DelegateInArgument x:TypeArguments="x:String" Name="DocumentPath" />
+                      </DelegateArgumentValue>
+                    </InArgument>
+                  </p2:DuAppClassifier.DocumentPath>
+                  <p2:DuAppClassifier.DocumentText>
+                    <InArgument x:TypeArguments="x:String">
+                      <DelegateArgumentValue x:TypeArguments="x:String">
+                        <DelegateInArgument x:TypeArguments="x:String" Name="DocumentText" />
+                      </DelegateArgumentValue>
+                    </InArgument>
+                  </p2:DuAppClassifier.DocumentText>
+                  <p2:DuAppClassifier.DocumentTypes>
+                    <InArgument x:TypeArguments="p4:ClassifierDocumentType[]">
+                      <DelegateArgumentValue x:TypeArguments="p4:ClassifierDocumentType[]">
+                        <DelegateInArgument x:TypeArguments="p4:ClassifierDocumentType[]" Name="DocumentTypes" />
+                      </DelegateArgumentValue>
+                    </InArgument>
+                  </p2:DuAppClassifier.DocumentTypes>
+                  <p2:DuAppClassifier.OriginalDocumentObjectModel>
+                    <InArgument x:TypeArguments="p3:Document">
+                      <DelegateArgumentValue x:TypeArguments="p3:Document">
+                        <DelegateInArgument x:TypeArguments="p3:Document" Name="OriginalDocumentObjectModel" />
+                      </DelegateArgumentValue>
+                    </InArgument>
+                  </p2:DuAppClassifier.OriginalDocumentObjectModel>
+                  <p2:DuAppClassifier.OriginalDocumentPath>
+                    <InArgument x:TypeArguments="x:String">
+                      <DelegateArgumentValue x:TypeArguments="x:String">
+                        <DelegateInArgument x:TypeArguments="x:String" Name="OriginalDocumentPath" />
+                      </DelegateArgumentValue>
+                    </InArgument>
+                  </p2:DuAppClassifier.OriginalDocumentPath>
+                  <p2:DuAppClassifier.OriginalDocumentText>
+                    <InArgument x:TypeArguments="x:String">
+                      <DelegateArgumentValue x:TypeArguments="x:String">
+                        <DelegateInArgument x:TypeArguments="x:String" Name="OriginalDocumentText" />
+                      </DelegateArgumentValue>
+                    </InArgument>
+                  </p2:DuAppClassifier.OriginalDocumentText>
+                  <p2:DuAppClassifier.PredictionId>
+                    <InArgument x:TypeArguments="x:String">
+                      <DelegateArgumentValue x:TypeArguments="x:String">
+                        <DelegateInArgument x:TypeArguments="x:String" Name="PredictionId" />
+                      </DelegateArgumentValue>
+                    </InArgument>
+                  </p2:DuAppClassifier.PredictionId>
+                </p2:DuAppClassifier>
+              </p2:ClassifyDocumentScope.Classifiers>
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </p2:ClassifyDocumentScope>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="512.8,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Document Type:-&quot;+classificationResults(0).DocumentTypeId.ToString]">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:LogMessage>
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="512.8,174.4" sap2010:WorkflowViewState.IdRef="LogMessage_2" Level="Info" Message="[&quot;Confidence Level Check:-&quot;+classificationResults(0).Confidence.ToString]">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+            </ui:LogMessage>
+            <If Condition="[classificationResults(0).DocumentTypeId.Contains(&quot;Covid&quot;)]" sap:VirtualizedContainerService.HintSize="512.8,2376.8" sap2010:WorkflowViewState.IdRef="If_1">
+              <sap:WorkflowViewStateService.ViewState>
+                <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                </scg:Dictionary>
+              </sap:WorkflowViewStateService.ViewState>
+              <If.Then>
+                <Sequence DisplayName="Then" sap:VirtualizedContainerService.HintSize="511.2,1936.8" sap2010:WorkflowViewState.IdRef="Sequence_2">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <p5:DataExtractionScope AvailableAssetPaths="{x:Array Type=x:String}" DocumentTypeId="{x:Null}" RuntimeAssetPath="{x:Null}" RuntimeTenantUrl="{x:Null}" ApplyGenerativeValidation="False" ClassificationResult="[classificationResults(0)]" DisplayName="Data Extraction Scope" DocumentObjectModel="[DOM]" DocumentPath="[FilePath]" DocumentText="[documentText]" ExtractionResult="[extractionResults]" FormatValuesIfPossible="True" GenerativeValidationConfidenceThreshold="99" sap:VirtualizedContainerService.HintSize="477.6,553.6" sap2010:WorkflowViewState.IdRef="DataExtractionScope_2" Taxonomy="[Taxonomy]" TaxonomyConfiguration="{}{&quot;TaxonomyMappings&quot;:{&quot;UI8afd6f38204d4971840d64559032fdf5&quot;:{&quot;DocumentTypeMappings&quot;:{&quot;ABC.Finance.Purchase_doc&quot;:{&quot;FieldMappings&quot;:{&quot;ABC.Finance.Purchase_doc.PurchaseOrderNumber&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.PurchaseOrderNumber&quot;,&quot;ExtractorTaxonomyFieldId&quot;:null,&quot;ShouldExtract&quot;:false},&quot;ABC.Finance.Purchase_doc.Date&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.Date&quot;,&quot;ExtractorTaxonomyFieldId&quot;:null,&quot;ShouldExtract&quot;:false},&quot;ABC.Finance.Purchase_doc.ClientName&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.ClientName&quot;,&quot;ExtractorTaxonomyFieldId&quot;:null,&quot;ShouldExtract&quot;:false},&quot;ABC.Finance.Purchase_doc.ClientAddress&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.ClientAddress&quot;,&quot;ExtractorTaxonomyFieldId&quot;:null,&quot;ShouldExtract&quot;:false}},&quot;ExtractorDocumentTypeId&quot;:&quot;\&quot;Covid\&quot;&quot;},&quot;ABC.Covid.Covid&quot;:{&quot;FieldMappings&quot;:{&quot;ABC.Covid.Covid.Name&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Covid.Covid.Name&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;Covid.vaccination-name\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Covid.Covid.Gender&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Covid.Covid.Gender&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;Covid.gender\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Covid.Covid.Age&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Covid.Covid.Age&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;Covid.age\&quot;&quot;,&quot;ShouldExtract&quot;:true}},&quot;ExtractorDocumentTypeId&quot;:&quot;\&quot;Covid\&quot;&quot;}}}},&quot;ExtractorMinimumConfidence&quot;:{&quot;UI8afd6f38204d4971840d64559032fdf5&quot;:&quot;0&quot;},&quot;ExtractorsAliases&quot;:{},&quot;DocumentTypeOptionsByExtractor&quot;:{&quot;UI8afd6f38204d4971840d64559032fdf5&quot;:[{&quot;FieldId&quot;:&quot;Covid&quot;,&quot;SubOptions&quot;:[{&quot;FieldId&quot;:&quot;Covid.vaccinated-by&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.vaccination-date&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.vaccination-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.vaccination-status&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.id&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.age&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.gender&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null}],&quot;Metadata&quot;:null}]}}">
+                    <p5:DataExtractionScope.Extractors>
+                      <p5:DuAppExtractor AvailableAssetPaths="{x:Array Type=x:String}" AvailableTags="{x:Array Type=x:String}" ReferenceDocumentId="{x:Null}" RuntimeAssetPath="{x:Null}" RuntimeTenantUrl="{x:Null}" SelectedTag="{x:Null}" WarningMessage="{x:Null}" DisplayName="Document Understanding Project Extractor" ErrorMessage="" sap:VirtualizedContainerService.HintSize="384,195.2" sap2010:WorkflowViewState.IdRef="DuAppExtractor_3" PersistenceId="UI8afd6f38204d4971840d64559032fdf5" SelectedProject="Modern_DU" SelectedVersion="Covid" TimeoutMs="900000">
+                        <p5:DuAppExtractor.AvailableProjects>
+                          <x:Array Type="x:String">
+                            <x:String>Predefined</x:String>
+                            <x:String>Predefined Non-Latin Languages</x:String>
+                            <x:String>Modern_DU</x:String>
+                            <x:String>Test</x:String>
+                          </x:Array>
+                        </p5:DuAppExtractor.AvailableProjects>
+                        <p5:DuAppExtractor.AvailableVersions>
+                          <x:Array Type="x:String">
+                            <x:String>Covid</x:String>
+                            <x:String>DU1</x:String>
+                          </x:Array>
+                        </p5:DuAppExtractor.AvailableVersions>
+                        <p5:DuAppExtractor.DocumentBounds>
+                          <InArgument x:TypeArguments="p7:ResultsDocumentBounds">
+                            <DelegateArgumentValue x:TypeArguments="p7:ResultsDocumentBounds">
+                              <DelegateInArgument x:TypeArguments="p7:ResultsDocumentBounds" Name="DocumentBounds" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.DocumentBounds>
+                        <p5:DuAppExtractor.DocumentObjectModel>
+                          <InArgument x:TypeArguments="p3:Document">
+                            <DelegateArgumentValue x:TypeArguments="p3:Document">
+                              <DelegateInArgument x:TypeArguments="p3:Document" Name="DocumentObjectModel" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.DocumentObjectModel>
+                        <p5:DuAppExtractor.DocumentPath>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="DocumentPath" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.DocumentPath>
+                        <p5:DuAppExtractor.DocumentText>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="DocumentText" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.DocumentText>
+                        <p5:DuAppExtractor.ExtractorDocumentType>
+                          <InArgument x:TypeArguments="p6:ExtractorDocumentType">
+                            <DelegateArgumentValue x:TypeArguments="p6:ExtractorDocumentType">
+                              <DelegateInArgument x:TypeArguments="p6:ExtractorDocumentType" Name="ExtractorDocumentType" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.ExtractorDocumentType>
+                        <p5:DuAppExtractor.ExtractorResult>
+                          <OutArgument x:TypeArguments="p6:ExtractorResult">
+                            <DelegateArgumentReference x:TypeArguments="p6:ExtractorResult">
+                              <DelegateOutArgument x:TypeArguments="p6:ExtractorResult" Name="ExtractorResult" />
+                            </DelegateArgumentReference>
+                          </OutArgument>
+                        </p5:DuAppExtractor.ExtractorResult>
+                        <p5:DuAppExtractor.OriginalDocumentObjectModel>
+                          <InArgument x:TypeArguments="p3:Document">
+                            <DelegateArgumentValue x:TypeArguments="p3:Document">
+                              <DelegateInArgument x:TypeArguments="p3:Document" Name="OriginalDocumentObjectModel" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.OriginalDocumentObjectModel>
+                        <p5:DuAppExtractor.OriginalDocumentPath>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="OriginalDocumentPath" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.OriginalDocumentPath>
+                        <p5:DuAppExtractor.OriginalDocumentText>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="OriginalDocumentText" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.OriginalDocumentText>
+                        <p5:DuAppExtractor.PredictionId>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="PredictionId" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.PredictionId>
+                      </p5:DuAppExtractor>
+                    </p5:DataExtractionScope.Extractors>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p5:DataExtractionScope>
+                  <p:CreateDocumentValidationAction ActionCatalog="{x:Null}" FieldsValidationConfidence="{x:Null}" FolderPath="{x:Null}" TimeoutMs="{x:Null}" ActionOutput="[ActionObject]" ActionPriority="Medium" ActionTitle="Covid Validation" AutomaticExtractionResults="[extractionResults]" BucketName="DU_StorageBucket" DisplayMode="Compact" DisplayName="Create Document Validation Action" DocumentObjectModel="[DOM]" DocumentPath="[FilePath]" DocumentText="[documentText]" EnableRTLControls="False" sap:VirtualizedContainerService.HintSize="477.6,404" sap2010:WorkflowViewState.IdRef="CreateDocumentValidationAction_2" RetryOnFailure="True" ShowOnlyRelevantPageRange="True" Taxonomy="[Taxonomy]">
+                    <p:CreateDocumentValidationAction.BucketFolderPath>
+                      <InArgument x:TypeArguments="x:String">
+                        <Literal x:TypeArguments="x:String" Value="" />
+                      </InArgument>
+                    </p:CreateDocumentValidationAction.BucketFolderPath>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p:CreateDocumentValidationAction>
+                  <p:WaitForDocumentValidationActionAndResume AutomaticExtractionResults="{x:Null}" DocumentObjectModel="{x:Null}" DocumentPath="{x:Null}" DownloadFolderPath="{x:Null}" StatusMessage="{x:Null}" Taxonomy="{x:Null}" TimeoutMs="{x:Null}" WaitItemDataObject="{x:Null}" ActionInput="[ActionObject]" ActionOutput="[ActionObject]" DisplayName="Wait For Document Validation Action And Resume" DocumentText="[documenttext]" sap:VirtualizedContainerService.HintSize="477.6,396.8" sap2010:WorkflowViewState.IdRef="WaitForDocumentValidationActionAndResume_2" RemoveDataFromStorage="False" RetryOnFailure="True" ValidatedExtractionResults="[extractionResults]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p:WaitForDocumentValidationActionAndResume>
+                  <p8:TrainExtractorsScope DisplayName="Train Extractors Scope" DocumentObjectModel="[DOM]" DocumentPath="[FilePath]" DocumentText="[documentText]" sap:VirtualizedContainerService.HintSize="477.6,522.4" HumanValidatedData="[extractionResults]" sap2010:WorkflowViewState.IdRef="TrainExtractorsScope_2" TaxonomyConfiguration="{}{&quot;TaxonomyMappings&quot;:{&quot;UIa2dfb6d520c44f84bb44da3417d04149&quot;:{&quot;DocumentTypeMappings&quot;:{&quot;ABC.Finance.Purchase_doc&quot;:{&quot;FieldMappings&quot;:{&quot;ABC.Finance.Purchase_doc.PurchaseOrderNumber&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.PurchaseOrderNumber&quot;,&quot;ExtractorTaxonomyFieldId&quot;:null,&quot;ShouldExtract&quot;:false},&quot;ABC.Finance.Purchase_doc.Date&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.Date&quot;,&quot;ExtractorTaxonomyFieldId&quot;:null,&quot;ShouldExtract&quot;:false},&quot;ABC.Finance.Purchase_doc.ClientName&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.ClientName&quot;,&quot;ExtractorTaxonomyFieldId&quot;:null,&quot;ShouldExtract&quot;:false},&quot;ABC.Finance.Purchase_doc.ClientAddress&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.ClientAddress&quot;,&quot;ExtractorTaxonomyFieldId&quot;:null,&quot;ShouldExtract&quot;:false}},&quot;ExtractorDocumentTypeId&quot;:&quot;\&quot;Covid\&quot;&quot;},&quot;ABC.Covid.Covid&quot;:{&quot;FieldMappings&quot;:{&quot;ABC.Covid.Covid.Name&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Covid.Covid.Name&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;Covid.name\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Covid.Covid.Gender&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Covid.Covid.Gender&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;Covid.gender\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Covid.Covid.Age&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Covid.Covid.Age&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;Covid.age\&quot;&quot;,&quot;ShouldExtract&quot;:true}},&quot;ExtractorDocumentTypeId&quot;:&quot;\&quot;Covid\&quot;&quot;}}}},&quot;ExtractorMinimumConfidence&quot;:{&quot;UIa2dfb6d520c44f84bb44da3417d04149&quot;:&quot;0&quot;},&quot;ExtractorsAliases&quot;:{},&quot;DocumentTypeOptionsByExtractor&quot;:{&quot;UIa2dfb6d520c44f84bb44da3417d04149&quot;:[{&quot;FieldId&quot;:&quot;Covid&quot;,&quot;SubOptions&quot;:[{&quot;FieldId&quot;:&quot;Covid.vaccinated-by&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.vaccination-date&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.vaccination-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.vaccination-status&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.id&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.age&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.gender&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;Covid.name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null}],&quot;Metadata&quot;:null}]}}">
+                    <p8:TrainExtractorsScope.Trainables>
+                      <p8:DuAppExtractorTrainer AvailableAssetPaths="{x:Array Type=x:String}" AvailableTags="{x:Array Type=x:String}" PredictionId="{x:Null}" RuntimeAssetPath="{x:Null}" RuntimeTenantUrl="{x:Null}" SelectedTag="{x:Null}" WarningMessage="{x:Null}" ActionInput="[ActionObject]" DisplayName="Document Understanding Project Extractor Trainer" ErrorMessage="" sap:VirtualizedContainerService.HintSize="384,244" sap2010:WorkflowViewState.IdRef="DuAppExtractorTrainer_2" PersistenceId="UIa2dfb6d520c44f84bb44da3417d04149" SelectedProject="Modern_DU" SelectedVersion="Covid" TimeoutMs="900000">
+                        <p8:DuAppExtractorTrainer.AvailableProjects>
+                          <x:Array Type="x:String">
+                            <x:String>Predefined</x:String>
+                            <x:String>Predefined Non-Latin Languages</x:String>
+                            <x:String>Modern_DU</x:String>
+                            <x:String>Test</x:String>
+                          </x:Array>
+                        </p8:DuAppExtractorTrainer.AvailableProjects>
+                        <p8:DuAppExtractorTrainer.AvailableVersions>
+                          <x:Array Type="x:String">
+                            <x:String>Covid</x:String>
+                            <x:String>DU1</x:String>
+                          </x:Array>
+                        </p8:DuAppExtractorTrainer.AvailableVersions>
+                        <p8:DuAppExtractorTrainer.DocumentObjectModel>
+                          <InArgument x:TypeArguments="p3:Document">
+                            <DelegateArgumentValue x:TypeArguments="p3:Document">
+                              <DelegateInArgument x:TypeArguments="p3:Document" Name="DocumentObjectModel" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p8:DuAppExtractorTrainer.DocumentObjectModel>
+                        <p8:DuAppExtractorTrainer.DocumentPath>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="DocumentPath" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p8:DuAppExtractorTrainer.DocumentPath>
+                        <p8:DuAppExtractorTrainer.DocumentText>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="DocumentText" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p8:DuAppExtractorTrainer.DocumentText>
+                        <p8:DuAppExtractorTrainer.HumanValidatedData>
+                          <InArgument x:TypeArguments="p7:ExtractionResult[]">
+                            <DelegateArgumentValue x:TypeArguments="p7:ExtractionResult[]">
+                              <DelegateInArgument x:TypeArguments="p7:ExtractionResult[]" Name="HumanValidatedData" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p8:DuAppExtractorTrainer.HumanValidatedData>
+                      </p8:DuAppExtractorTrainer>
+                    </p8:TrainExtractorsScope.Trainables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p8:TrainExtractorsScope>
+                </Sequence>
+              </If.Then>
+              <If.Else>
+                <Sequence DisplayName="Else" sap:VirtualizedContainerService.HintSize="511.2,278.4" sap2010:WorkflowViewState.IdRef="Sequence_3">
+                  <sap:WorkflowViewStateService.ViewState>
+                    <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                      <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                      <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                    </scg:Dictionary>
+                  </sap:WorkflowViewStateService.ViewState>
+                  <p5:DataExtractionScope AvailableAssetPaths="{x:Array Type=x:String}" ClassificationResult="{x:Null}" RuntimeAssetPath="{x:Null}" RuntimeTenantUrl="{x:Null}" ApplyGenerativeValidation="False" DisplayName="Data Extraction Scope" DocumentObjectModel="[DOM]" DocumentPath="[FilePath]" DocumentText="[documentText]" DocumentTypeId="ABC.Finance.Purchase_doc" ExtractionResult="[extractionResults]" FormatValuesIfPossible="True" GenerativeValidationConfidenceThreshold="99" sap:VirtualizedContainerService.HintSize="477.6,56.8" sap2010:WorkflowViewState.IdRef="DataExtractionScope_1" Taxonomy="[Taxonomy]" TaxonomyConfiguration="{}{&quot;TaxonomyMappings&quot;:{&quot;UI8afd6f38204d4971840d64559032fdf5&quot;:{&quot;DocumentTypeMappings&quot;:{&quot;ABC.Finance.Purchase_doc&quot;:{&quot;FieldMappings&quot;:{&quot;ABC.Finance.Purchase_doc.PurchaseOrderNumber&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.PurchaseOrderNumber&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;purchase_orders.po-number\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Finance.Purchase_doc.Date&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.Date&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;purchase_orders.date\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Finance.Purchase_doc.ClientName&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.ClientName&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;purchase_orders.client-name\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Finance.Purchase_doc.ClientAddress&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.ClientAddress&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;purchase_orders.client-address\&quot;&quot;,&quot;ShouldExtract&quot;:true}},&quot;ExtractorDocumentTypeId&quot;:&quot;\&quot;purchase_orders\&quot;&quot;}}}},&quot;ExtractorMinimumConfidence&quot;:{&quot;UI8afd6f38204d4971840d64559032fdf5&quot;:&quot;0&quot;},&quot;ExtractorsAliases&quot;:{},&quot;DocumentTypeOptionsByExtractor&quot;:{&quot;UI8afd6f38204d4971840d64559032fdf5&quot;:[{&quot;FieldId&quot;:&quot;purchase_orders&quot;,&quot;SubOptions&quot;:[{&quot;FieldId&quot;:&quot;purchase_orders.po-number&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.date&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.client-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.client-address&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.vendor-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.vendor-address&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.shipping-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.shipping-address&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.billing-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.billing-address&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.payment-terms&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.delivery-by-date&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.discount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.net-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.tax-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.tax-rate&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.total-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items&quot;,&quot;SubOptions&quot;:[{&quot;FieldId&quot;:&quot;purchase_orders.items.line-number&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.description&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.product-code&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.unit-measure&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.unit-price&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.quantity&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.line-tax-rate&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.line-tax-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.line-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null}],&quot;Metadata&quot;:null}],&quot;Metadata&quot;:null}]}}">
+                    <p5:DataExtractionScope.Extractors>
+                      <p5:DuAppExtractor AvailableAssetPaths="{x:Array Type=x:String}" AvailableTags="{x:Array Type=x:String}" ReferenceDocumentId="{x:Null}" RuntimeAssetPath="{x:Null}" RuntimeTenantUrl="{x:Null}" SelectedTag="{x:Null}" WarningMessage="{x:Null}" DisplayName="Document Understanding Project Extractor" ErrorMessage="" sap:VirtualizedContainerService.HintSize="384,195.2" sap2010:WorkflowViewState.IdRef="DuAppExtractor_1" PersistenceId="UI8afd6f38204d4971840d64559032fdf5" SelectedProject="Modern_DU" SelectedVersion="DU1" TimeoutMs="900000">
+                        <p5:DuAppExtractor.AvailableProjects>
+                          <x:Array Type="x:String">
+                            <x:String>Predefined</x:String>
+                            <x:String>Predefined Non-Latin Languages</x:String>
+                            <x:String>Modern_DU</x:String>
+                            <x:String>Test</x:String>
+                          </x:Array>
+                        </p5:DuAppExtractor.AvailableProjects>
+                        <p5:DuAppExtractor.AvailableVersions>
+                          <x:Array Type="x:String">
+                            <x:String>Covid</x:String>
+                            <x:String>DU1</x:String>
+                          </x:Array>
+                        </p5:DuAppExtractor.AvailableVersions>
+                        <p5:DuAppExtractor.DocumentBounds>
+                          <InArgument x:TypeArguments="p7:ResultsDocumentBounds">
+                            <DelegateArgumentValue x:TypeArguments="p7:ResultsDocumentBounds">
+                              <DelegateInArgument x:TypeArguments="p7:ResultsDocumentBounds" Name="DocumentBounds" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.DocumentBounds>
+                        <p5:DuAppExtractor.DocumentObjectModel>
+                          <InArgument x:TypeArguments="p3:Document">
+                            <DelegateArgumentValue x:TypeArguments="p3:Document">
+                              <DelegateInArgument x:TypeArguments="p3:Document" Name="DocumentObjectModel" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.DocumentObjectModel>
+                        <p5:DuAppExtractor.DocumentPath>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="DocumentPath" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.DocumentPath>
+                        <p5:DuAppExtractor.DocumentText>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="DocumentText" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.DocumentText>
+                        <p5:DuAppExtractor.ExtractorDocumentType>
+                          <InArgument x:TypeArguments="p6:ExtractorDocumentType">
+                            <DelegateArgumentValue x:TypeArguments="p6:ExtractorDocumentType">
+                              <DelegateInArgument x:TypeArguments="p6:ExtractorDocumentType" Name="ExtractorDocumentType" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.ExtractorDocumentType>
+                        <p5:DuAppExtractor.ExtractorResult>
+                          <OutArgument x:TypeArguments="p6:ExtractorResult">
+                            <DelegateArgumentReference x:TypeArguments="p6:ExtractorResult">
+                              <DelegateOutArgument x:TypeArguments="p6:ExtractorResult" Name="ExtractorResult" />
+                            </DelegateArgumentReference>
+                          </OutArgument>
+                        </p5:DuAppExtractor.ExtractorResult>
+                        <p5:DuAppExtractor.OriginalDocumentObjectModel>
+                          <InArgument x:TypeArguments="p3:Document">
+                            <DelegateArgumentValue x:TypeArguments="p3:Document">
+                              <DelegateInArgument x:TypeArguments="p3:Document" Name="OriginalDocumentObjectModel" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.OriginalDocumentObjectModel>
+                        <p5:DuAppExtractor.OriginalDocumentPath>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="OriginalDocumentPath" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.OriginalDocumentPath>
+                        <p5:DuAppExtractor.OriginalDocumentText>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="OriginalDocumentText" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.OriginalDocumentText>
+                        <p5:DuAppExtractor.PredictionId>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="PredictionId" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p5:DuAppExtractor.PredictionId>
+                      </p5:DuAppExtractor>
+                    </p5:DataExtractionScope.Extractors>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p5:DataExtractionScope>
+                  <p:CreateDocumentValidationAction ActionCatalog="{x:Null}" FieldsValidationConfidence="{x:Null}" FolderPath="{x:Null}" TimeoutMs="{x:Null}" ActionOutput="[ActionObject]" ActionPriority="Medium" ActionTitle="Purchase Order Validation" AutomaticExtractionResults="[extractionResults]" BucketName="DU_StorageBucket" DisplayMode="Compact" DisplayName="Create Document Validation Action" DocumentObjectModel="[DOM]" DocumentPath="[FilePath]" DocumentText="[documentText]" EnableRTLControls="False" sap:VirtualizedContainerService.HintSize="477.6,56.8" sap2010:WorkflowViewState.IdRef="CreateDocumentValidationAction_1" RetryOnFailure="True" ShowOnlyRelevantPageRange="True" Taxonomy="[Taxonomy]">
+                    <p:CreateDocumentValidationAction.BucketFolderPath>
+                      <InArgument x:TypeArguments="x:String">
+                        <Literal x:TypeArguments="x:String" Value="" />
+                      </InArgument>
+                    </p:CreateDocumentValidationAction.BucketFolderPath>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p:CreateDocumentValidationAction>
+                  <p:WaitForDocumentValidationActionAndResume AutomaticExtractionResults="{x:Null}" DocumentObjectModel="{x:Null}" DocumentPath="{x:Null}" DownloadFolderPath="{x:Null}" StatusMessage="{x:Null}" Taxonomy="{x:Null}" TimeoutMs="{x:Null}" WaitItemDataObject="{x:Null}" ActionInput="[ActionObject]" ActionOutput="[ActionObject]" DisplayName="Wait For Document Validation Action And Resume" DocumentText="[documenttext]" sap:VirtualizedContainerService.HintSize="477.6,56.8" sap2010:WorkflowViewState.IdRef="WaitForDocumentValidationActionAndResume_1" RemoveDataFromStorage="False" RetryOnFailure="True" ValidatedExtractionResults="[extractionResults]">
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p:WaitForDocumentValidationActionAndResume>
+                  <p8:TrainExtractorsScope DisplayName="Train Extractors Scope" DocumentObjectModel="[DOM]" DocumentPath="[FilePath]" DocumentText="[documentText]" sap:VirtualizedContainerService.HintSize="477.6,48" HumanValidatedData="[extractionResults]" sap2010:WorkflowViewState.IdRef="TrainExtractorsScope_1" TaxonomyConfiguration="{}{&quot;TaxonomyMappings&quot;:{&quot;UIa2dfb6d520c44f84bb44da3417d04149&quot;:{&quot;DocumentTypeMappings&quot;:{&quot;ABC.Finance.Purchase_doc&quot;:{&quot;FieldMappings&quot;:{&quot;ABC.Finance.Purchase_doc.PurchaseOrderNumber&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.PurchaseOrderNumber&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;purchase_orders.po-number\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Finance.Purchase_doc.Date&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.Date&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;purchase_orders.date\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Finance.Purchase_doc.ClientName&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.ClientName&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;purchase_orders.client-name\&quot;&quot;,&quot;ShouldExtract&quot;:true},&quot;ABC.Finance.Purchase_doc.ClientAddress&quot;:{&quot;OriginalTaxonomyFieldId&quot;:&quot;ABC.Finance.Purchase_doc.ClientAddress&quot;,&quot;ExtractorTaxonomyFieldId&quot;:&quot;\&quot;purchase_orders.client-address\&quot;&quot;,&quot;ShouldExtract&quot;:true}},&quot;ExtractorDocumentTypeId&quot;:&quot;\&quot;purchase_orders\&quot;&quot;}}}},&quot;ExtractorMinimumConfidence&quot;:{&quot;UIa2dfb6d520c44f84bb44da3417d04149&quot;:&quot;0&quot;},&quot;ExtractorsAliases&quot;:{},&quot;DocumentTypeOptionsByExtractor&quot;:{&quot;UIa2dfb6d520c44f84bb44da3417d04149&quot;:[{&quot;FieldId&quot;:&quot;purchase_orders&quot;,&quot;SubOptions&quot;:[{&quot;FieldId&quot;:&quot;purchase_orders.po-number&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.date&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.client-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.client-address&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.vendor-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.vendor-address&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.shipping-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.shipping-address&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.billing-name&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.billing-address&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.payment-terms&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.delivery-by-date&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.discount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.net-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.tax-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.tax-rate&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.total-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items&quot;,&quot;SubOptions&quot;:[{&quot;FieldId&quot;:&quot;purchase_orders.items.line-number&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.description&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.product-code&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.unit-measure&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.unit-price&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.quantity&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.line-tax-rate&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.line-tax-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null},{&quot;FieldId&quot;:&quot;purchase_orders.items.line-amount&quot;,&quot;SubOptions&quot;:[],&quot;Metadata&quot;:null}],&quot;Metadata&quot;:null}],&quot;Metadata&quot;:null}]}}">
+                    <p8:TrainExtractorsScope.Trainables>
+                      <p8:DuAppExtractorTrainer AvailableAssetPaths="{x:Array Type=x:String}" AvailableTags="{x:Array Type=x:String}" PredictionId="{x:Null}" RuntimeAssetPath="{x:Null}" RuntimeTenantUrl="{x:Null}" SelectedTag="{x:Null}" WarningMessage="{x:Null}" ActionInput="[ActionObject]" DisplayName="Document Understanding Project Extractor Trainer" ErrorMessage="" sap:VirtualizedContainerService.HintSize="384,244" sap2010:WorkflowViewState.IdRef="DuAppExtractorTrainer_1" PersistenceId="UIa2dfb6d520c44f84bb44da3417d04149" SelectedProject="Modern_DU" SelectedVersion="DU1" TimeoutMs="900000">
+                        <p8:DuAppExtractorTrainer.AvailableProjects>
+                          <x:Array Type="x:String">
+                            <x:String>Predefined</x:String>
+                            <x:String>Predefined Non-Latin Languages</x:String>
+                            <x:String>Modern_DU</x:String>
+                            <x:String>Test</x:String>
+                          </x:Array>
+                        </p8:DuAppExtractorTrainer.AvailableProjects>
+                        <p8:DuAppExtractorTrainer.AvailableVersions>
+                          <x:Array Type="x:String">
+                            <x:String>Covid</x:String>
+                            <x:String>DU1</x:String>
+                          </x:Array>
+                        </p8:DuAppExtractorTrainer.AvailableVersions>
+                        <p8:DuAppExtractorTrainer.DocumentObjectModel>
+                          <InArgument x:TypeArguments="p3:Document">
+                            <DelegateArgumentValue x:TypeArguments="p3:Document">
+                              <DelegateInArgument x:TypeArguments="p3:Document" Name="DocumentObjectModel" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p8:DuAppExtractorTrainer.DocumentObjectModel>
+                        <p8:DuAppExtractorTrainer.DocumentPath>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="DocumentPath" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p8:DuAppExtractorTrainer.DocumentPath>
+                        <p8:DuAppExtractorTrainer.DocumentText>
+                          <InArgument x:TypeArguments="x:String">
+                            <DelegateArgumentValue x:TypeArguments="x:String">
+                              <DelegateInArgument x:TypeArguments="x:String" Name="DocumentText" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p8:DuAppExtractorTrainer.DocumentText>
+                        <p8:DuAppExtractorTrainer.HumanValidatedData>
+                          <InArgument x:TypeArguments="p7:ExtractionResult[]">
+                            <DelegateArgumentValue x:TypeArguments="p7:ExtractionResult[]">
+                              <DelegateInArgument x:TypeArguments="p7:ExtractionResult[]" Name="HumanValidatedData" />
+                            </DelegateArgumentValue>
+                          </InArgument>
+                        </p8:DuAppExtractorTrainer.HumanValidatedData>
+                      </p8:DuAppExtractorTrainer>
+                    </p8:TrainExtractorsScope.Trainables>
+                    <sap:WorkflowViewStateService.ViewState>
+                      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                        <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                        <x:Boolean x:Key="IsPinned">False</x:Boolean>
+                      </scg:Dictionary>
+                    </sap:WorkflowViewStateService.ViewState>
+                  </p8:TrainExtractorsScope>
+                </Sequence>
+              </If.Else>
+            </If>
+          </Sequence>
+        </ActivityAction>
+      </ui:ForEach.Body>
+    </ui:ForEach>
+  </Sequence>
+</Activity>
